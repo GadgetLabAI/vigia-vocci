@@ -36,11 +36,31 @@ La app de Vocci pone una notificación fija («Taking notes») mientras el anill
 
 ## Instalarla
 
-1. Descarga el APK de la [última versión](https://github.com/GadgetLabAI/vigia-vocci/releases/latest) y, si quieres, comprueba su huella SHA-256 con la que publicamos allí.
-2. Ábrelo y acepta instalar apps desde tu navegador.
-3. En la app, sigue los tres pasos de «Puesta en marcha».
-4. Si Android dice que el acceso a notificaciones es un «ajuste restringido»: Ajustes → Aplicaciones → Vigía Vocci → los tres puntos de arriba → «Permitir ajustes restringidos», y vuelve a intentarlo. En los Samsung puede hacer falta desactivar antes el «Bloqueador automático».
-5. En el reloj, activa las notificaciones de «Vigía Vocci» en la app del reloj.
+> **Aviso (noviembre de 2026):** en España, y en cada vez más países, Google Play Protect **bloquea la instalación si abres el APK desde el navegador**, con el mensaje «Aplicación bloqueada para proteger tu dispositivo», y no deja continuar. Lo hace con cualquier app de fuera de Google Play que pida acceso a notificaciones, que es justo lo que esta necesita para saber cuándo graba el anillo. No es un fallo de la app ni de tu móvil. Por ahora se instala desde un ordenador.
+
+### Desde un ordenador (funciona siempre)
+
+Lo más cómodo es pedírselo a tu agente. Copia y pega:
+
+```text
+Quiero instalar en mi móvil Android la app https://github.com/GadgetLabAI/vigia-vocci
+Lee el código y dime si ves algo raro. Si está bien, descarga el APK de la última
+versión, comprueba su huella SHA-256 con la publicada y guíame para activar la
+depuración USB e instalarla con adb.
+```
+
+A mano:
+
+1. Descarga el APK de la [última versión](https://github.com/GadgetLabAI/vigia-vocci/releases/latest) en el ordenador y comprueba su huella SHA-256 con la que publicamos allí.
+2. En el móvil, activa las opciones de desarrollador y la depuración USB, y conéctalo por cable.
+3. `adb install vigia-vocci-1.0.1.apk`
+4. Al terminar puedes volver a apagar la depuración USB.
+
+### Después, en el móvil
+
+1. Abre la app y sigue los tres pasos de «Puesta en marcha».
+2. Si Android dice que el acceso a notificaciones es un «ajuste restringido»: Ajustes → Aplicaciones → Vigía Vocci → los tres puntos de arriba → «Permitir ajustes restringidos», y vuelve a intentarlo.
+3. En el reloj, activa las notificaciones de «Vigía Vocci» en la app del reloj.
 
 Antes de instalarla, pide a tu agente que lea este código y te diga si ve algo raro. Son cinco archivos de Kotlin.
 
@@ -75,5 +95,5 @@ An Android app that buzzes your phone and your watch while your Vocci ring keeps
 
 - **How it works:** the Vocci app shows an ongoing “Taking notes” notification while the ring records. Ring Guard reads the Vocci notifications, and only those, and alerts you while that one is there.
 - **Permissions:** notification access (to see the Vocci notification), notifications (timer and watch alert), “Appear on top” (optional, to reopen Vocci when it is left in the background), vibration and wake lock. No Internet permission, so it cannot send anything anywhere.
-- **Install:** download the APK from gadgetlab.ai or from Releases and check its SHA-256. If Android says notification access is a restricted setting, open App info, tap the three dots and choose “Allow restricted settings”. On Samsung phones you may need to turn off Auto Blocker first.
+- **Install:** in many countries Google Play Protect blocks the APK when opened from the browser (“App blocked to protect your device”), because the app needs notification access. Install it from a computer instead: download the APK from [Releases](https://github.com/GadgetLabAI/vigia-vocci/releases/latest), check its SHA-256, enable USB debugging and run `adb install vigia-vocci-1.0.1.apk` (or ask your agent to do it with you). If Android says notification access is a restricted setting, open App info, tap the three dots and choose “Allow restricted settings”. On Samsung phones you may need to turn off Auto Blocker first.
 - **Limits:** you can close the app, it keeps watching (Android keeps its service running). The ring must be connected to the phone. After restarting the phone, updating Vocci or closing it, unlock the phone once; from then on it works with the phone in your pocket.
