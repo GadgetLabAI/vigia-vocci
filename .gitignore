@@ -1,0 +1,9 @@
+build/
+.gradle/
+.kotlin/
+local.properties
+salida/
+scripts/
+*.p12
+*.jks
+*.keystore

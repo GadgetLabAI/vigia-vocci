@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">Vigía para Vocci</string>
+    <string name="app_short">Vigía Vocci</string>
+    <string name="by_gadgetlab">Una app gratis de GadgetLab</string>
+
+    <string name="status_watching">Vigilando</string>
+    <string name="status_watching_sub">Si el anillo se queda grabando, te vibra el móvil.</string>
+    <string name="status_recording">Grabando</string>
+    <string name="status_recording_sub">Tu anillo está grabando ahora mismo.</string>
+    <string name="status_muted_sub">Avisos callados para esta grabación.</string>
+    <string name="status_setup">Falta un paso</string>
+    <string name="status_setup_sub">La app necesita leer las notificaciones de Vocci para saber cuándo graba el anillo.</string>
+    <string name="status_paused">En pausa</string>
+    <string name="status_paused_sub">La Vigía está apagada. No avisa hasta que la enciendas.</string>
+    <string name="mute_now">Ya lo sé, no vibres más</string>
+
+    <string name="setup_title">Puesta en marcha</string>
+    <string name="setup_access">Acceso a notificaciones</string>
+    <string name="setup_access_sub">Activa «%1$s» en la lista.</string>
+    <string name="setup_restricted">Si Android dice que el ajuste está restringido</string>
+    <string name="setup_restricted_sub">Abre Información de la app, toca los tres puntos de arriba y elige «Permitir ajustes restringidos». Después vuelve e inténtalo otra vez.</string>
+    <string name="setup_notify">Mostrar notificaciones</string>
+    <string name="setup_notify_sub">Para el cronómetro y para que el aviso llegue al reloj.</string>
+    <string name="setup_overlay">Abrir Vocci sola</string>
+    <string name="setup_overlay_sub">Si Vocci se queda en segundo plano (al reiniciar el móvil o al cerrarla) deja de avisar de las grabaciones. Con esto, la Vigía la vuelve a abrir. Android lo llama «Aparecer encima».</string>
+    <string name="setup_vocci_missing">La app de Vocci no está instalada en este móvil.</string>
+    <string name="open">Abrir</string>
+    <string name="app_info">Info de la app</string>
+    <string name="allow">Permitir</string>
+    <string name="done">Hecho</string>
+
+    <string name="settings_enabled">Vigía encendida</string>
+    <string name="settings_interval">Vibrar cada</string>
+    <string name="settings_grace">Primer aviso a los</string>
+    <string name="settings_grace_hint">Deja margen para las notas que grabas a propósito.</string>
+    <string name="settings_watch">Avisar también en el reloj</string>
+    <string name="settings_watch_sub">Manda una notificación con cada vibración. Activa esta app en los ajustes de notificaciones del reloj.</string>
+    <string name="opt_same">Sin espera</string>
+    <string name="opt_15s">15 s</string>
+    <string name="opt_30s">30 s</string>
+    <string name="opt_1min">1 min</string>
+    <string name="opt_2min">2 min</string>
+    <string name="test_vibration">Probar la vibración</string>
+
+    <string name="last_recording">Última grabación: %1$s, %2$s</string>
+    <string name="last_none">Todavía no ha visto ninguna grabación.</string>
+    <string name="unknown_title">Vocci ha puesto una notificación que la app no conoce: «%1$s». Si los avisos dejan de funcionar, escríbenos.</string>
+
+    <string name="privacy_title">Lo que ve esta app</string>
+    <string name="privacy_body">No tiene permiso de Internet, así que no puede enviar nada a ningún sitio. Solo mira las notificaciones de la app de Vocci y no guarda más que tus ajustes.</string>
+    <string name="limits_body">Funciona mientras el anillo esté conectado al móvil por Bluetooth. Si grabas lejos del móvil, no se entera.</string>
+    <string name="unofficial">No es una app oficial de Vocci. Versión %1$s</string>
+
+    <string name="channel_status">Cronómetro de grabación</string>
+    <string name="channel_status_desc">Enseña cuánto lleva grabando el anillo.</string>
+    <string name="channel_alert">Avisos</string>
+    <string name="channel_alert_desc">El aviso que se repite mientras el anillo sigue grabando.</string>
+    <string name="notif_recording_title">Tu anillo está grabando</string>
+    <string name="notif_recording_text">El móvil vibrará hasta que lo pares.</string>
+    <string name="notif_muted_text">Avisos callados para esta grabación.</string>
+    <string name="alert_title">Tu anillo sigue grabando</string>
+    <string name="alert_text">Lleva %1$s.</string>
+    <string name="headless_title">Abre la app de Vocci</string>
+    <string name="headless_text">Vocci está en segundo plano y así no dice cuándo graba el anillo. Toca para abrirla; después los avisos vuelven a funcionar.</string>
+    <string name="action_mute">Ya lo sé</string>
+
+    <string name="dur_s">%1$d s</string>
+    <string name="dur_min">%1$d min</string>
+    <string name="dur_h_min">%1$d h %2$d min</string>
+</resources>

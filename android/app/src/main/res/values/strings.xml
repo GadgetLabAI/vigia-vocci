@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">Ring Guard for Vocci</string>
+    <string name="app_short">Ring Guard</string>
+    <string name="by_gadgetlab">A free app by GadgetLab</string>
+
+    <string name="status_watching">Watching</string>
+    <string name="status_watching_sub">If your ring keeps recording, your phone will buzz.</string>
+    <string name="status_recording">Recording</string>
+    <string name="status_recording_sub">Your ring is recording right now.</string>
+    <string name="status_muted_sub">Alerts are off for this recording.</string>
+    <string name="status_setup">One step left</string>
+    <string name="status_setup_sub">The app needs to read the Vocci notifications to know when the ring is recording.</string>
+    <string name="status_paused">Paused</string>
+    <string name="status_paused_sub">The guard is off. No alerts until you turn it back on.</string>
+    <string name="mute_now">Got it, stop buzzing</string>
+
+    <string name="setup_title">Setup</string>
+    <string name="setup_access">Notification access</string>
+    <string name="setup_access_sub">Turn on “%1$s” in the list.</string>
+    <string name="setup_restricted">If Android says the setting is restricted</string>
+    <string name="setup_restricted_sub">Open App info, tap the three dots at the top and choose “Allow restricted settings”. Then come back and try again.</string>
+    <string name="setup_notify">Show notifications</string>
+    <string name="setup_notify_sub">For the timer, and so the alert reaches your watch.</string>
+    <string name="setup_overlay">Open Vocci by itself</string>
+    <string name="setup_overlay_sub">When Vocci is left in the background (after a restart, or when you close it) it stops reporting recordings. With this, the guard reopens it. Android calls it “Appear on top”.</string>
+    <string name="setup_vocci_missing">The Vocci app is not installed on this phone.</string>
+    <string name="open">Open</string>
+    <string name="app_info">App info</string>
+    <string name="allow">Allow</string>
+    <string name="done">Done</string>
+
+    <string name="settings_enabled">Guard on</string>
+    <string name="settings_interval">Buzz every</string>
+    <string name="settings_grace">First alert after</string>
+    <string name="settings_grace_hint">Leave some room for the notes you record on purpose.</string>
+    <string name="settings_watch">Alert on the watch too</string>
+    <string name="settings_watch_sub">Sends a notification with each buzz. Turn this app on in the notification settings of your watch.</string>
+    <string name="opt_same">No wait</string>
+    <string name="opt_15s">15 s</string>
+    <string name="opt_30s">30 s</string>
+    <string name="opt_1min">1 min</string>
+    <string name="opt_2min">2 min</string>
+    <string name="test_vibration">Try the buzz</string>
+
+    <string name="last_recording">Last recording: %1$s, %2$s</string>
+    <string name="last_none">No recordings seen yet.</string>
+    <string name="unknown_title">Vocci showed a notification this app does not know: “%1$s”. If the alerts stop working, tell us.</string>
+
+    <string name="privacy_title">What this app can see</string>
+    <string name="privacy_body">It has no Internet permission, so it cannot send anything anywhere. It only looks at the notifications from the Vocci app and stores nothing but your settings.</string>
+    <string name="limits_body">It works while the ring is connected to your phone over Bluetooth. If you record away from the phone, it cannot know.</string>
+    <string name="unofficial">Not an official Vocci app. Version %1$s</string>
+
+    <string name="channel_status">Recording timer</string>
+    <string name="channel_status_desc">Shows how long the ring has been recording.</string>
+    <string name="channel_alert">Alerts</string>
+    <string name="channel_alert_desc">The repeated warning while the ring keeps recording.</string>
+    <string name="notif_recording_title">Your ring is recording</string>
+    <string name="notif_recording_text">The phone will buzz until you stop it.</string>
+    <string name="notif_muted_text">Alerts are off for this recording.</string>
+    <string name="alert_title">Your ring is still recording</string>
+    <string name="alert_text">%1$s so far.</string>
+    <string name="headless_title">Open the Vocci app</string>
+    <string name="headless_text">Vocci is running in the background and will not say when the ring records. Tap to open it; after that the alerts work again.</string>
+    <string name="action_mute">Got it</string>
+
+    <string name="dur_s">%1$d s</string>
+    <string name="dur_min">%1$d min</string>
+    <string name="dur_h_min">%1$d h %2$d min</string>
+</resources>
