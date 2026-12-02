@@ -6,7 +6,9 @@ App de Android que te avisa, con una vibración en el móvil y en el reloj, si t
 
 No es una app oficial de Vocci. Gratis, sin anuncios y sin permiso de Internet.
 
-> 📺 **¿No conoces el anillo Vocci?** Lo probamos a fondo y enseñamos esta app en [nuestro canal de YouTube](https://www.youtube.com/@GadgetLabOficial).
+> 📺 **¿No conoces el anillo Vocci?** Lo probamos a fondo y enseñamos esta app en [este vídeo](https://youtu.be/TalIl9egbE8) ([la Vigía empieza en el 11:15](https://youtu.be/TalIl9egbE8?t=675)).
+>
+> [![Anillo VOCCI: hablo con mis agentes de IA desde el anillo](https://img.youtube.com/vi/TalIl9egbE8/hqdefault.jpg)](https://youtu.be/TalIl9egbE8)
 
 **Español** · [English](#english)
 
