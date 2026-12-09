@@ -6,6 +6,8 @@ App de Android que te avisa, con una vibración en el móvil y en el reloj, si t
 
 No es una app oficial de Vocci. Gratis, sin anuncios y sin permiso de Internet.
 
+**[📲 Descárgala en Google Play](https://play.google.com/store/apps/details?id=ai.gadgetlab.vigia)**
+
 > 📺 **¿No conoces el anillo Vocci?** Lo probamos a fondo y enseñamos esta app en [este vídeo](https://youtu.be/TalIl9egbE8) ([la Vigía empieza en el 11:15](https://youtu.be/TalIl9egbE8?t=675)).
 >
 > [![Anillo VOCCI: hablo con mis agentes de IA desde el anillo](https://img.youtube.com/vi/TalIl9egbE8/hqdefault.jpg)](https://youtu.be/TalIl9egbE8)
@@ -38,9 +40,13 @@ La app de Vocci pone una notificación fija («Taking notes») mientras el anill
 
 ## Instalarla
 
-> **Aviso (noviembre de 2026):** en España, y en cada vez más países, Google Play Protect **bloquea la instalación si abres el APK desde el navegador**, con el mensaje «Aplicación bloqueada para proteger tu dispositivo», y no deja continuar. Lo hace con cualquier app de fuera de Google Play que pida acceso a notificaciones, que es justo lo que esta necesita para saber cuándo graba el anillo. No es un fallo de la app ni de tu móvil. Por ahora se instala desde un ordenador.
+### Desde Google Play (lo más fácil)
 
-### Desde un ordenador (funciona siempre)
+Está en Google Play como **Vigía para Vocci**: [instálala desde aquí](https://play.google.com/store/apps/details?id=ai.gadgetlab.vigia). Se actualiza sola, como cualquier app.
+
+### Desde un ordenador, sin Play
+
+> Si abres el APK desde el navegador del móvil, Google Play Protect **bloquea la instalación** («Aplicación bloqueada para proteger tu dispositivo»). Lo hace con cualquier app de fuera de Google Play que pida acceso a notificaciones. No es un fallo de la app ni de tu móvil. Por eso, sin Play, se instala desde un ordenador.
 
 Lo más cómodo es pedírselo a tu agente. Copia y pega:
 
@@ -93,9 +99,9 @@ Código bajo licencia MIT. La tipografía Bricolage Grotesque va con su licencia
 
 ![Ring Guard for Vocci: is your ring still recording?](docs/banner-en.png)
 
-An Android app that buzzes your phone and your watch while your Vocci ring keeps recording. Made by [GadgetLab](https://gadgetlab.ai). Not an official Vocci app. Free, no ads, no Internet permission.
+An Android app that buzzes your phone and your watch while your Vocci ring keeps recording. Made by [GadgetLab](https://gadgetlab.ai). Not an official Vocci app. Free, no ads, no Internet permission. **[Get it on Google Play](https://play.google.com/store/apps/details?id=ai.gadgetlab.vigia)**.
 
 - **How it works:** the Vocci app shows an ongoing “Taking notes” notification while the ring records. Ring Guard reads the Vocci notifications, and only those, and alerts you while that one is there.
 - **Permissions:** notification access (to see the Vocci notification), notifications (timer and watch alert), “Appear on top” (optional, to reopen Vocci when it is left in the background), vibration and wake lock. No Internet permission, so it cannot send anything anywhere.
-- **Install:** in many countries Google Play Protect blocks the APK when opened from the browser (“App blocked to protect your device”), because the app needs notification access. Install it from a computer instead: download the APK from [Releases](https://github.com/GadgetLabAI/vigia-vocci/releases/latest), check its SHA-256, enable USB debugging and run `adb install vigia-vocci-1.0.1.apk` (or ask your agent to do it with you). If Android says notification access is a restricted setting, open App info, tap the three dots and choose “Allow restricted settings”. On Samsung phones you may need to turn off Auto Blocker first.
+- **Install:** the easiest way is [Google Play](https://play.google.com/store/apps/details?id=ai.gadgetlab.vigia) (listed as “Vigía para Vocci”). Without Play: in many countries Google Play Protect blocks the APK when opened from the browser (“App blocked to protect your device”), because the app needs notification access. Install it from a computer instead: download the APK from [Releases](https://github.com/GadgetLabAI/vigia-vocci/releases/latest), check its SHA-256, enable USB debugging and run `adb install vigia-vocci-1.0.1.apk` (or ask your agent to do it with you). If Android says notification access is a restricted setting, open App info, tap the three dots and choose “Allow restricted settings”. On Samsung phones you may need to turn off Auto Blocker first.
 - **Limits:** you can close the app, it keeps watching (Android keeps its service running). The ring must be connected to the phone. After restarting the phone, updating Vocci or closing it, unlock the phone once; from then on it works with the phone in your pocket.
